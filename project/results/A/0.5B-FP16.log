@@ -1,0 +1,328 @@
+[0.5B-FP16] loading data
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating train split:   0%|          | 0/87599 [00:00<?, ? examples/s]
+Generating train split:  73%|███████▎  | 64000/87599 [00:00<00:00, 631635.13 examples/s]
+Generating train split: 100%|██████████| 87599/87599 [00:00<00:00, 619630.69 examples/s]
+
+Generating validation split:   0%|          | 0/10570 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 10570/10570 [00:00<00:00, 375541.44 examples/s]
+
+Generating train split:   0%|          | 0/90447 [00:00<?, ? examples/s]
+Generating train split:   4%|▍         | 4000/90447 [00:00<00:02, 31630.24 examples/s]
+Generating train split:  10%|▉         | 9000/90447 [00:00<00:02, 38164.25 examples/s]
+Generating train split:  17%|█▋        | 15000/90447 [00:00<00:01, 44909.55 examples/s]
+Generating train split:  23%|██▎       | 21000/90447 [00:00<00:01, 45633.68 examples/s]
+Generating train split:  30%|██▉       | 27000/90447 [00:00<00:01, 46293.38 examples/s]
+Generating train split:  36%|███▋      | 33000/90447 [00:00<00:01, 49458.09 examples/s]
+Generating train split:  43%|████▎     | 39000/90447 [00:00<00:01, 48756.42 examples/s]
+Generating train split:  51%|█████     | 46224/90447 [00:01<00:00, 46578.59 examples/s]
+Generating train split:  58%|█████▊    | 52224/90447 [00:01<00:00, 48299.91 examples/s]
+Generating train split:  63%|██████▎   | 57224/90447 [00:01<00:00, 47072.17 examples/s]
+Generating train split:  70%|██████▉   | 63224/90447 [00:01<00:00, 46566.51 examples/s]
+Generating train split:  77%|███████▋  | 69224/90447 [00:01<00:00, 48834.85 examples/s]
+Generating train split:  83%|████████▎ | 75224/90447 [00:01<00:00, 48632.71 examples/s]
+Generating train split:  90%|████████▉ | 81224/90447 [00:01<00:00, 47840.10 examples/s]
+Generating train split:  96%|█████████▋| 87224/90447 [00:01<00:00, 50077.66 examples/s]
+Generating train split: 100%|██████████| 90447/90447 [00:01<00:00, 47933.44 examples/s]
+
+Generating validation split:   0%|          | 0/7405 [00:00<?, ? examples/s]
+Generating validation split:  68%|██████▊   | 5000/7405 [00:00<00:00, 42213.20 examples/s]
+Generating validation split: 100%|██████████| 7405/7405 [00:00<00:00, 48966.51 examples/s]
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2956.11it/s]
+[0.5B-FP16] indexes: squad 5098 chunks, hotpot 4955 chunks
+W1127 21:45:32.690000 63 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1127 21:45:32.691000 63 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1127 21:45:32.691000 63 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=63) INFO 11-27 21:45:39 [startup.py:96] non-default args: {'dtype': 'half', 'seed': 42, 'max_model_len': 8192, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.6, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=63) WARNING 11-27 21:45:39 [arg_utils.py:2015] The global random seed is set to 42. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+(MainProcess pid=63) INFO 11-27 21:45:55 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+(MainProcess pid=63) WARNING 11-27 21:45:55 [model.py:2560] Casting torch.bfloat16 to torch.float16.
+(MainProcess pid=63) INFO 11-27 21:45:55 [model.py:2214] Using max model len 8192
+(MainProcess pid=63) INFO 11-27 21:45:55 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(MainProcess pid=63) INFO 11-27 21:45:55 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  33%|███▎      | 3/9 [00:00<00:00, 23.41it/s]
+Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 29.79it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 21.81it/s]
+(MainProcess pid=63) INFO 11-27 21:45:59 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='Qwen/Qwen2.5-0.5B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-0.5B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=main, tokenizer_revision=main, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=42, served_model_name=Qwen/Qwen2.5-0.5B-Instruct, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'max_prefill_cudagraph_capture_tokens': 512, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256], 'max_decode_cudagraph_capture_requests': 256, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+(MainProcess pid=63) INFO 11-27 21:46:00 [parallel_state.py:1935] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_9d21ef22cfec4badb10fc840fe17d86d backend=nccl
+(MainProcess pid=63) INFO 11-27 21:46:00 [parallel_state.py:2394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(MainProcess pid=63) INFO 11-27 21:46:01 [cuda.py:239] NVIDIA Confidential Computing not detected via NVML
+(MainProcess pid=63) INFO 11-27 21:46:01 [model_runner.py:412] Loading model from scratch...
+(MainProcess pid=63) ERROR 11-27 21:46:02 [fa_utils.py:212] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability >= 8
+(MainProcess pid=63) INFO 11-27 21:46:02 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].
+(MainProcess pid=63) INFO 11-27 21:46:03 [base_loader.py:95] Initializing model took 1.226209 seconds
+(MainProcess pid=63) INFO 11-27 21:46:10 [weight_utils.py:567] Time spent downloading weights for Qwen/Qwen2.5-0.5B-Instruct: 7.347893 seconds
+(MainProcess pid=63) INFO 11-27 21:46:10 [weight_utils.py:1154] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 0.92 GiB. Available RAM: 4.62 GiB.
+(MainProcess pid=63) INFO 11-27 21:46:10 [weight_utils.py:1177] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight embed_tokens.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.0.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.0.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.0.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.0.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.1.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.1.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.1.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.1.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.10.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:10 [utils.py:345] Attempted to load weight layers.10.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.10.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.10.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.11.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.11.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.11.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.11.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.12.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.12.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.12.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.12.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.13.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.13.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.13.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.13.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.14.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.14.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.14.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.14.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.15.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.15.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.15.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.15.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.16.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.16.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.16.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.16.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.17.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.17.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.17.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.17.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.18.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.18.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.18.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.18.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.19.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.19.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.19.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.19.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.2.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.2.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.2.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.2.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.20.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.20.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.20.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.20.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.21.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.21.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.21.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.21.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.22.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.22.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.22.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.22.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.23.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.23.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.23.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.23.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.3.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.3.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.3.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.3.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.4.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.4.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.4.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.4.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.5.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.5.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.5.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.5.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.6.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.6.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.6.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.6.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.7.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.7.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.7.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.7.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.8.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.8.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.8.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.8.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.9.input_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.9.mlp.down_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.9.post_attention_layernorm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight layers.9.self_attn.o_proj.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+(MainProcess pid=63) WARNING 11-27 21:46:11 [utils.py:345] Attempted to load weight norm.weight with dtype torch.bfloat16 into parameter with dtype torch.float16
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.49it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.49it/s]
+
+(MainProcess pid=63) INFO 11-27 21:46:11 [default_loader.py:543] Loading weights took 0.68 seconds
+(MainProcess pid=63) INFO 11-27 21:46:14 [model_runner.py:441] Model loading took 0.93 GiB memory and 12.698970 seconds
+(MainProcess pid=63) WARNING 11-27 21:46:14 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(MainProcess pid=63) INFO 11-27 21:46:14 [torch_utils.py:301] Reducing Torch threads from 2 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(MainProcess pid=63) INFO 11-27 21:46:14 [utils.py:419] Using LBNHC KV cache layout.
+(MainProcess pid=63) INFO 11-27 21:46:16 [monitor.py:40] [backbone] Starting torch.compile
+(MainProcess pid=63) INFO 11-27 21:46:22 [backends.py:1110] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/15c4e1cc26/rank_0_0/backbone for vLLM's torch.compile
+(MainProcess pid=63) INFO 11-27 21:46:22 [backends.py:1167] [backbone] Dynamo bytecode transform time: 5.82 s
+[rank0]:W1127 21:46:27.253000 63 torch/_inductor/utils.py:1806] Not enough SMs to use max_autotune_gemm mode
+(MainProcess pid=63) INFO 11-27 21:46:29 [backends.py:421] [backbone] Compiling a graph for compile range (1, 8192) takes 6.66 s
+(MainProcess pid=63) INFO 11-27 21:46:33 [backends.py:952] collected artifacts: 25 entries, 3 artifacts, 4022117 bytes total
+(MainProcess pid=63) INFO 11-27 21:46:33 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/477977b3205087503031c0bef8a7deb6a4c37f39c890dbf11fa29db9a62df190/rank_0_0/model
+(MainProcess pid=63) INFO 11-27 21:46:33 [monitor.py:62] [backbone] torch.compile took 16.64 s in total
+(MainProcess pid=63) INFO 11-27 21:46:33 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.01 s
+(MainProcess pid=63) INFO 11-27 21:46:43 [gpu_worker.py:795] Available KV cache memory: 7.34 GiB
+(MainProcess pid=63) INFO 11-27 21:46:43 [kernel_warmup.py:294] JIT kernel warmup starting.
+(MainProcess pid=63) INFO 11-27 21:46:43 [kernel_warmup.py:304] JIT kernel warmup finished in 0.00s.
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]
+Capturing CUDA graphs (PIECEWISE):   4%|▍         | 2/51 [00:00<00:02, 18.95it/s]
+Capturing CUDA graphs (PIECEWISE):  10%|▉         | 5/51 [00:00<00:02, 20.58it/s]
+Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 8/51 [00:00<00:02, 21.02it/s]
+Capturing CUDA graphs (PIECEWISE):  22%|██▏       | 11/51 [00:00<00:01, 21.37it/s]
+Capturing CUDA graphs (PIECEWISE):  27%|██▋       | 14/51 [00:00<00:01, 20.48it/s]
+Capturing CUDA graphs (PIECEWISE):  33%|███▎      | 17/51 [00:00<00:01, 20.38it/s]
+Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:00<00:01, 20.74it/s]
+Capturing CUDA graphs (PIECEWISE):  45%|████▌     | 23/51 [00:01<00:01, 21.16it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████     | 26/51 [00:01<00:01, 21.42it/s]
+Capturing CUDA graphs (PIECEWISE):  57%|█████▋    | 29/51 [00:01<00:01, 21.53it/s]
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 32/51 [00:01<00:00, 21.69it/s]
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 35/51 [00:01<00:00, 21.78it/s]
+Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:01<00:00, 21.19it/s]
+Capturing CUDA graphs (PIECEWISE):  80%|████████  | 41/51 [00:02<00:01,  8.10it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:02<00:00,  9.84it/s]
+Capturing CUDA graphs (PIECEWISE):  92%|█████████▏| 47/51 [00:03<00:00, 11.61it/s]
+Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:03<00:00, 13.36it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:03<00:00, 15.95it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL):   9%|▊         | 3/35 [00:00<00:01, 24.93it/s]
+Capturing CUDA graphs (FULL):  17%|█▋        | 6/35 [00:00<00:01, 24.26it/s]
+Capturing CUDA graphs (FULL):  26%|██▌       | 9/35 [00:00<00:01, 24.63it/s]
+Capturing CUDA graphs (FULL):  34%|███▍      | 12/35 [00:00<00:00, 25.12it/s]
+Capturing CUDA graphs (FULL):  43%|████▎     | 15/35 [00:00<00:00, 25.61it/s]
+Capturing CUDA graphs (FULL):  51%|█████▏    | 18/35 [00:00<00:00, 25.86it/s]
+Capturing CUDA graphs (FULL):  60%|██████    | 21/35 [00:00<00:00, 26.12it/s]
+Capturing CUDA graphs (FULL):  69%|██████▊   | 24/35 [00:00<00:00, 26.28it/s]
+Capturing CUDA graphs (FULL):  77%|███████▋  | 27/35 [00:01<00:00, 26.03it/s]
+Capturing CUDA graphs (FULL):  86%|████████▌ | 30/35 [00:01<00:00, 25.87it/s]
+Capturing CUDA graphs (FULL):  94%|█████████▍| 33/35 [00:01<00:00, 26.11it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 35/35 [00:01<00:00, 25.82it/s]
+(MainProcess pid=63) INFO 11-27 21:47:10 [model_runner.py:1216] Graph capturing finished in 6 secs, took 0.34 GiB
+(MainProcess pid=63) INFO 11-27 21:47:10 [gpu_worker.py:1175] Free memory on device (14.2/14.56 GiB) on startup. Desired GPU memory utilization is (0.6, 8.74 GiB). Actual usage is 1.15 GiB for consumed memory (weights + non-torch), 0.25 GiB for peak activation, and 0.34 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=7358119732` (6.85 GiB) to fit into requested memory, or `--kv-cache-memory=13227838464` (12.32 GiB) to fully utilize gpu memory. Current kv cache memory in use is 7.34 GiB.
+(MainProcess pid=63) INFO 11-27 21:47:11 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(MainProcess pid=63) INFO 11-27 21:47:12 [extensible_kv_cache.py:693] Memory after warmup: 12.67 GiB free, 0.05 GiB committed to the KV cache, 0.6 GiB kept for transient activations (0.31 GiB allocated at peak, 0.6 GiB of torch reservation growth); 9024 KV cache blocks (6.61 GiB) fit within the requested 8.74 GiB. Torch may reserve up to 7.01 GiB.
+(MainProcess pid=63) INFO 11-27 21:47:12 [kv_cache_utils.py:1168] GPU KV cache size: 577,536 tokens, Maximum concurrency for 8,192 tokens per request: 70.50x
+(MainProcess pid=63) INFO 11-27 21:47:12 [extensible_kv_cache.py:536] Extended KV cache to 9024 blocks (6.61 GiB).
+(MainProcess pid=63) INFO 11-27 21:47:12 [core.py:451] init engine (profile, create kv cache, warmup model) took 58.38 s (compilation: 16.64 s)
+(MainProcess pid=63) INFO 11-27 21:47:12 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[0.5B-FP16] reader loaded in 100 s, quantization=None
+(MainProcess pid=63) WARNING 11-27 21:47:13 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+[0.5B-FP16] idle power [31.43, 9.51] W
+[0.5B-FP16] rep 0 squad  dense         k=10 batch   n=300 x1 acc=0.460    47.2 s   3028.0 J (10.09 J/q, other GPUs [452] J)
+[0.5B-FP16] rep 0 squad  dense         k=10 batch50 n= 50 x1 acc=0.440     9.1 s    576.2 J (11.52 J/q, other GPUs [89] J)
+[0.5B-FP16] rep 0 squad  dense         k=10 seq50   n= 50 x1 acc=0.440    11.0 s    713.8 J (14.28 J/q, other GPUs [107] J)
+[0.5B-FP16] rep 0 squad  dense         k=3  batch   n=300 x1 acc=0.580    10.1 s    645.1 J (2.15 J/q, other GPUs [98] J)
+[0.5B-FP16] rep 0 squad  dense         k=3  batch50 n= 50 x3 acc=0.520     1.8 s    114.8 J (2.30 J/q, other GPUs [17] J)
+[0.5B-FP16] rep 0 squad  dense         k=3  seq50   n= 50 x2 acc=0.520     3.9 s    251.3 J (5.03 J/q, other GPUs [37] J)
+[0.5B-FP16] rep 0 hotpot dense         k=5  batch   n=200 x1 acc=0.240    14.8 s    929.1 J (4.65 J/q, other GPUs [144] J)
+[0.5B-FP16] rep 0 hotpot dense         k=5  batch50 n= 50 x2 acc=0.240     3.8 s    241.1 J (4.82 J/q, other GPUs [37] J)
+[0.5B-FP16] rep 0 hotpot dense         k=5  seq50   n= 50 x1 acc=0.240     6.1 s    391.7 J (7.83 J/q, other GPUs [59] J)
+[0.5B-FP16] rep 0 hotpot dense         k=3  batch   n=200 x1 acc=0.235     7.6 s    478.2 J (2.39 J/q, other GPUs [73] J)
+[0.5B-FP16] rep 0 hotpot dense         k=3  batch50 n= 50 x3 acc=0.180     2.1 s    131.2 J (2.62 J/q, other GPUs [20] J)
+[0.5B-FP16] rep 0 hotpot dense         k=3  seq50   n= 50 x2 acc=0.180     4.3 s    279.1 J (5.58 J/q, other GPUs [42] J)
+[0.5B-FP16] rep 0 hotpot dense         k=10 batch   n=200 x1 acc=0.200    46.0 s   2894.4 J (14.47 J/q, other GPUs [440] J)
+[0.5B-FP16] rep 0 hotpot dense         k=10 batch50 n= 50 x1 acc=0.240    11.2 s    714.0 J (14.28 J/q, other GPUs [106] J)
+[0.5B-FP16] rep 0 hotpot dense         k=10 seq50   n= 50 x1 acc=0.220    13.5 s    883.1 J (17.66 J/q, other GPUs [129] J)
+[0.5B-FP16] rep 0 squad  dense         k=5  batch   n=300 x1 acc=0.533    18.6 s   1172.8 J (3.91 J/q, other GPUs [177] J)
+[0.5B-FP16] rep 0 squad  dense         k=5  batch50 n= 50 x2 acc=0.540     3.3 s    211.7 J (4.23 J/q, other GPUs [31] J)
+[0.5B-FP16] rep 0 squad  dense         k=5  seq50   n= 50 x1 acc=0.540     5.4 s    345.3 J (6.91 J/q, other GPUs [51] J)
+[0.5B-FP16] rep 0 squad  closed_book   k=0  batch   n=300 x4 acc=0.067     1.5 s     91.7 J (0.31 J/q, other GPUs [14] J)
+[0.5B-FP16] rep 0 squad  closed_book   k=0  batch50 n= 50 x15 acc=0.080     0.3 s     22.4 J (0.45 J/q, other GPUs [3] J)
+[0.5B-FP16] rep 0 squad  closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    163.9 J (3.28 J/q, other GPUs [24] J)
+[0.5B-FP16] rep 0 hotpot closed_book   k=0  batch   n=200 x5 acc=0.085     1.1 s     71.3 J (0.36 J/q, other GPUs [11] J)
+[0.5B-FP16] rep 0 hotpot closed_book   k=0  batch50 n= 50 x14 acc=0.080     0.4 s     24.3 J (0.49 J/q, other GPUs [4] J)
+[0.5B-FP16] rep 0 hotpot closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    161.8 J (3.24 J/q, other GPUs [23] J)
+[0.5B-FP16] rep 0 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.285    54.2 s   3461.1 J (17.31 J/q, other GPUs [509] J)
+[0.5B-FP16] rep 0 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.260    16.2 s   1044.7 J (20.89 J/q, other GPUs [152] J)
+[0.5B-FP16] rep 0 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.240   107.8 s   7038.5 J (140.77 J/q, other GPUs [1009] J)
+[0.5B-FP16] rep 0 squad  dense         k=1  batch   n=300 x2 acc=0.560     4.2 s    268.4 J (0.89 J/q, other GPUs [39] J)
+[0.5B-FP16] rep 0 squad  dense         k=1  batch50 n= 50 x7 acc=0.540     0.8 s     49.1 J (0.98 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 0 squad  dense         k=1  seq50   n= 50 x2 acc=0.540     2.8 s    181.7 J (3.63 J/q, other GPUs [27] J)
+[0.5B-FP16] rep 0 hotpot dense         k=1  batch   n=200 x2 acc=0.220     3.1 s    193.2 J (0.97 J/q, other GPUs [29] J)
+[0.5B-FP16] rep 0 hotpot dense         k=1  batch50 n= 50 x7 acc=0.220     0.7 s     47.9 J (0.96 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 0 hotpot dense         k=1  seq50   n= 50 x2 acc=0.220     2.7 s    175.2 J (3.50 J/q, other GPUs [25] J)
+[0.5B-FP16] rep 1 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.285    54.2 s   3459.5 J (17.30 J/q, other GPUs [506] J)
+[0.5B-FP16] rep 1 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.260    16.2 s   1043.7 J (20.87 J/q, other GPUs [152] J)
+[0.5B-FP16] rep 1 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.240   107.8 s   7038.0 J (140.76 J/q, other GPUs [1010] J)
+[0.5B-FP16] rep 1 hotpot closed_book   k=0  batch   n=200 x5 acc=0.085     1.2 s     72.7 J (0.36 J/q, other GPUs [11] J)
+[0.5B-FP16] rep 1 hotpot closed_book   k=0  batch50 n= 50 x14 acc=0.080     0.4 s     24.7 J (0.49 J/q, other GPUs [4] J)
+[0.5B-FP16] rep 1 hotpot closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    161.9 J (3.24 J/q, other GPUs [23] J)
+[0.5B-FP16] rep 1 squad  dense         k=10 batch   n=300 x1 acc=0.460    48.0 s   3091.2 J (10.30 J/q, other GPUs [454] J)
+[0.5B-FP16] rep 1 squad  dense         k=10 batch50 n= 50 x1 acc=0.440     8.8 s    556.1 J (11.12 J/q, other GPUs [83] J)
+[0.5B-FP16] rep 1 squad  dense         k=10 seq50   n= 50 x1 acc=0.440    10.8 s    704.3 J (14.09 J/q, other GPUs [102] J)
+[0.5B-FP16] rep 1 squad  dense         k=3  batch   n=300 x1 acc=0.580    10.0 s    634.2 J (2.11 J/q, other GPUs [96] J)
+[0.5B-FP16] rep 1 squad  dense         k=3  batch50 n= 50 x3 acc=0.520     1.8 s    114.4 J (2.29 J/q, other GPUs [17] J)
+[0.5B-FP16] rep 1 squad  dense         k=3  seq50   n= 50 x2 acc=0.520     3.9 s    253.5 J (5.07 J/q, other GPUs [37] J)
+[0.5B-FP16] rep 1 hotpot dense         k=10 batch   n=200 x1 acc=0.200    46.0 s   2924.2 J (14.62 J/q, other GPUs [439] J)
+[0.5B-FP16] rep 1 hotpot dense         k=10 batch50 n= 50 x1 acc=0.240    11.2 s    709.0 J (14.18 J/q, other GPUs [106] J)
+[0.5B-FP16] rep 1 hotpot dense         k=10 seq50   n= 50 x1 acc=0.220    13.5 s    882.3 J (17.65 J/q, other GPUs [128] J)
+[0.5B-FP16] rep 1 hotpot dense         k=5  batch   n=200 x1 acc=0.240    14.9 s    935.2 J (4.68 J/q, other GPUs [141] J)
+[0.5B-FP16] rep 1 hotpot dense         k=5  batch50 n= 50 x2 acc=0.240     3.8 s    240.7 J (4.81 J/q, other GPUs [36] J)
+[0.5B-FP16] rep 1 hotpot dense         k=5  seq50   n= 50 x1 acc=0.240     6.1 s    390.4 J (7.81 J/q, other GPUs [57] J)
+[0.5B-FP16] rep 1 hotpot dense         k=3  batch   n=200 x1 acc=0.235     7.5 s    473.4 J (2.37 J/q, other GPUs [71] J)
+[0.5B-FP16] rep 1 hotpot dense         k=3  batch50 n= 50 x3 acc=0.180     2.0 s    129.1 J (2.58 J/q, other GPUs [19] J)
+[0.5B-FP16] rep 1 hotpot dense         k=3  seq50   n= 50 x2 acc=0.180     4.3 s    276.3 J (5.53 J/q, other GPUs [41] J)
+[0.5B-FP16] rep 1 hotpot dense         k=1  batch   n=200 x2 acc=0.220     3.1 s    194.5 J (0.97 J/q, other GPUs [29] J)
+[0.5B-FP16] rep 1 hotpot dense         k=1  batch50 n= 50 x7 acc=0.220     0.8 s     48.0 J (0.96 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 1 hotpot dense         k=1  seq50   n= 50 x2 acc=0.220     2.7 s    171.8 J (3.44 J/q, other GPUs [25] J)
+[0.5B-FP16] rep 1 squad  dense         k=1  batch   n=300 x2 acc=0.560     4.2 s    262.8 J (0.88 J/q, other GPUs [40] J)
+[0.5B-FP16] rep 1 squad  dense         k=1  batch50 n= 50 x7 acc=0.540     0.8 s     50.0 J (1.00 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 1 squad  dense         k=1  seq50   n= 50 x2 acc=0.540     2.9 s    185.0 J (3.70 J/q, other GPUs [27] J)
+[0.5B-FP16] rep 1 squad  dense         k=5  batch   n=300 x1 acc=0.533    18.7 s   1185.8 J (3.95 J/q, other GPUs [175] J)
+[0.5B-FP16] rep 1 squad  dense         k=5  batch50 n= 50 x2 acc=0.540     3.3 s    209.6 J (4.19 J/q, other GPUs [31] J)
+[0.5B-FP16] rep 1 squad  dense         k=5  seq50   n= 50 x1 acc=0.540     5.4 s    345.9 J (6.92 J/q, other GPUs [50] J)
+[0.5B-FP16] rep 1 squad  closed_book   k=0  batch   n=300 x4 acc=0.067     1.5 s     91.7 J (0.31 J/q, other GPUs [14] J)
+[0.5B-FP16] rep 1 squad  closed_book   k=0  batch50 n= 50 x15 acc=0.080     0.3 s     22.6 J (0.45 J/q, other GPUs [3] J)
+[0.5B-FP16] rep 1 squad  closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    163.8 J (3.28 J/q, other GPUs [23] J)
+[0.5B-FP16] rep 2 hotpot closed_book   k=0  batch   n=200 x5 acc=0.085     1.1 s     71.2 J (0.36 J/q, other GPUs [11] J)
+[0.5B-FP16] rep 2 hotpot closed_book   k=0  batch50 n= 50 x14 acc=0.080     0.4 s     24.4 J (0.49 J/q, other GPUs [4] J)
+[0.5B-FP16] rep 2 hotpot closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    161.7 J (3.23 J/q, other GPUs [23] J)
+[0.5B-FP16] rep 2 squad  dense         k=10 batch   n=300 x1 acc=0.460    48.1 s   3089.2 J (10.30 J/q, other GPUs [450] J)
+[0.5B-FP16] rep 2 squad  dense         k=10 batch50 n= 50 x1 acc=0.440     8.7 s    561.2 J (11.22 J/q, other GPUs [81] J)
+[0.5B-FP16] rep 2 squad  dense         k=10 seq50   n= 50 x1 acc=0.440    10.8 s    705.7 J (14.11 J/q, other GPUs [101] J)
+[0.5B-FP16] rep 2 squad  closed_book   k=0  batch   n=300 x4 acc=0.067     1.4 s     90.3 J (0.30 J/q, other GPUs [14] J)
+[0.5B-FP16] rep 2 squad  closed_book   k=0  batch50 n= 50 x15 acc=0.080     0.3 s     21.8 J (0.44 J/q, other GPUs [3] J)
+[0.5B-FP16] rep 2 squad  closed_book   k=0  seq50   n= 50 x3 acc=0.080     2.5 s    163.4 J (3.27 J/q, other GPUs [23] J)
+[0.5B-FP16] rep 2 hotpot dense         k=3  batch   n=200 x1 acc=0.235     7.4 s    475.8 J (2.38 J/q, other GPUs [70] J)
+[0.5B-FP16] rep 2 hotpot dense         k=3  batch50 n= 50 x3 acc=0.180     2.1 s    130.5 J (2.61 J/q, other GPUs [19] J)
+[0.5B-FP16] rep 2 hotpot dense         k=3  seq50   n= 50 x2 acc=0.180     4.3 s    275.7 J (5.51 J/q, other GPUs [41] J)
+[0.5B-FP16] rep 2 squad  dense         k=3  batch   n=300 x1 acc=0.580    10.2 s    644.9 J (2.15 J/q, other GPUs [96] J)
+[0.5B-FP16] rep 2 squad  dense         k=3  batch50 n= 50 x3 acc=0.520     1.8 s    117.7 J (2.35 J/q, other GPUs [17] J)
+[0.5B-FP16] rep 2 squad  dense         k=3  seq50   n= 50 x2 acc=0.520     4.0 s    253.7 J (5.07 J/q, other GPUs [37] J)
+[0.5B-FP16] rep 2 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.285    54.0 s   3441.7 J (17.21 J/q, other GPUs [506] J)
+[0.5B-FP16] rep 2 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.260    16.3 s   1042.9 J (20.86 J/q, other GPUs [152] J)
+[0.5B-FP16] rep 2 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.240   107.9 s   7042.3 J (140.85 J/q, other GPUs [1009] J)
+[0.5B-FP16] rep 2 squad  dense         k=1  batch   n=300 x2 acc=0.560     4.2 s    268.3 J (0.89 J/q, other GPUs [40] J)
+[0.5B-FP16] rep 2 squad  dense         k=1  batch50 n= 50 x7 acc=0.540     0.8 s     49.2 J (0.98 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 2 squad  dense         k=1  seq50   n= 50 x2 acc=0.540     2.9 s    180.9 J (3.62 J/q, other GPUs [27] J)
+[0.5B-FP16] rep 2 squad  dense         k=5  batch   n=300 x1 acc=0.533    18.7 s   1177.9 J (3.93 J/q, other GPUs [175] J)
+[0.5B-FP16] rep 2 squad  dense         k=5  batch50 n= 50 x2 acc=0.540     3.3 s    210.2 J (4.20 J/q, other GPUs [31] J)
+[0.5B-FP16] rep 2 squad  dense         k=5  seq50   n= 50 x1 acc=0.540     5.4 s    346.1 J (6.92 J/q, other GPUs [50] J)
+[0.5B-FP16] rep 2 hotpot dense         k=1  batch   n=200 x2 acc=0.220     3.1 s    192.6 J (0.96 J/q, other GPUs [29] J)
+[0.5B-FP16] rep 2 hotpot dense         k=1  batch50 n= 50 x7 acc=0.220     0.7 s     48.0 J (0.96 J/q, other GPUs [7] J)
+[0.5B-FP16] rep 2 hotpot dense         k=1  seq50   n= 50 x2 acc=0.220     2.7 s    171.5 J (3.43 J/q, other GPUs [26] J)
+[0.5B-FP16] rep 2 hotpot dense         k=10 batch   n=200 x1 acc=0.200    46.0 s   2925.3 J (14.63 J/q, other GPUs [435] J)
+[0.5B-FP16] rep 2 hotpot dense         k=10 batch50 n= 50 x1 acc=0.240    11.2 s    717.7 J (14.35 J/q, other GPUs [107] J)
+[0.5B-FP16] rep 2 hotpot dense         k=10 seq50   n= 50 x1 acc=0.220    13.5 s    882.9 J (17.66 J/q, other GPUs [129] J)
+[0.5B-FP16] rep 2 hotpot dense         k=5  batch   n=200 x1 acc=0.240    14.9 s    935.8 J (4.68 J/q, other GPUs [143] J)
+[0.5B-FP16] rep 2 hotpot dense         k=5  batch50 n= 50 x2 acc=0.240     3.8 s    237.3 J (4.75 J/q, other GPUs [36] J)
+[0.5B-FP16] rep 2 hotpot dense         k=5  seq50   n= 50 x1 acc=0.240     6.0 s    391.7 J (7.83 J/q, other GPUs [57] J)
+[0.5B-FP16] done in 28.9 min -> results/0.5B-FP16.json

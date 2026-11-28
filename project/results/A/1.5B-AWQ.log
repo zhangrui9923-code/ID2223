@@ -1,0 +1,219 @@
+[1.5B-AWQ] loading data
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3052.17it/s]
+[1.5B-AWQ] indexes: squad 5098 chunks, hotpot 4955 chunks
+W1127 23:44:39.655000 767 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1127 23:44:39.655000 767 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1127 23:44:39.656000 767 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=767) INFO 11-27 23:44:43 [startup.py:96] non-default args: {'dtype': 'half', 'seed': 42, 'max_model_len': 8192, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.6, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct-AWQ'}
+(MainProcess pid=767) WARNING 11-27 23:44:43 [arg_utils.py:2015] The global random seed is set to 42. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+(MainProcess pid=767) INFO 11-27 23:44:44 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+(MainProcess pid=767) INFO 11-27 23:44:44 [model.py:2214] Using max model len 8192
+(MainProcess pid=767) INFO 11-27 23:44:45 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(MainProcess pid=767) INFO 11-27 23:44:45 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  33%|███▎      | 3/9 [00:00<00:00, 23.08it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 40.26it/s]
+(MainProcess pid=767) INFO 11-27 23:44:49 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='Qwen/Qwen2.5-1.5B-Instruct-AWQ', speculative_config=None, tokenizer='Qwen/Qwen2.5-1.5B-Instruct-AWQ', skip_tokenizer_init=False, tokenizer_mode=auto, revision=main, tokenizer_revision=main, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=auto_awq, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=42, served_model_name=Qwen/Qwen2.5-1.5B-Instruct-AWQ, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'max_prefill_cudagraph_capture_tokens': 512, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256], 'max_decode_cudagraph_capture_requests': 256, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+(MainProcess pid=767) INFO 11-27 23:44:49 [parallel_state.py:1935] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_b5c8f05f24d64e5298a445a431fa4b56 backend=nccl
+(MainProcess pid=767) INFO 11-27 23:44:49 [parallel_state.py:2394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(MainProcess pid=767) INFO 11-27 23:44:50 [cuda.py:239] NVIDIA Confidential Computing not detected via NVML
+(MainProcess pid=767) INFO 11-27 23:44:50 [model_runner.py:412] Loading model from scratch...
+(MainProcess pid=767) INFO 11-27 23:44:50 [__init__.py:949] Using MarlinLinearKernel for mixed-precision linear
+(MainProcess pid=767) INFO 11-27 23:44:50 [auto_awq.py:457] Using MarlinLinearKernel for AutoAWQMarlinLinearMethod
+(MainProcess pid=767) ERROR 11-27 23:44:51 [fa_utils.py:212] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability >= 8
+(MainProcess pid=767) INFO 11-27 23:44:51 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].
+(MainProcess pid=767) INFO 11-27 23:44:52 [base_loader.py:95] Initializing model took 1.164011 seconds
+(MainProcess pid=767) INFO 11-27 23:45:03 [weight_utils.py:567] Time spent downloading weights for Qwen/Qwen2.5-1.5B-Instruct-AWQ: 11.203057 seconds
+(MainProcess pid=767) INFO 11-27 23:45:03 [weight_utils.py:1154] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 1.50 GiB. Available RAM: 3.35 GiB.
+(MainProcess pid=767) INFO 11-27 23:45:03 [weight_utils.py:1177] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.72it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.72it/s]
+
+(MainProcess pid=767) INFO 11-27 23:45:04 [default_loader.py:543] Loading weights took 0.59 seconds
+(MainProcess pid=767) INFO 11-27 23:45:08 [model_runner.py:441] Model loading took 1.1 GiB memory and 18.275146 seconds
+(MainProcess pid=767) WARNING 11-27 23:45:08 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(MainProcess pid=767) INFO 11-27 23:45:08 [torch_utils.py:301] Reducing Torch threads from 2 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(MainProcess pid=767) INFO 11-27 23:45:08 [utils.py:419] Using LBNHC KV cache layout.
+(MainProcess pid=767) INFO 11-27 23:45:11 [monitor.py:40] [backbone] Starting torch.compile
+(MainProcess pid=767) INFO 11-27 23:45:20 [backends.py:1110] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/97ea42715d/rank_0_0/backbone for vLLM's torch.compile
+(MainProcess pid=767) INFO 11-27 23:45:20 [backends.py:1167] [backbone] Dynamo bytecode transform time: 9.37 s
+(MainProcess pid=767) INFO 11-27 23:45:27 [backends.py:421] [backbone] Compiling a graph for compile range (1, 8192) takes 6.57 s
+(MainProcess pid=767) INFO 11-27 23:45:31 [backends.py:952] collected artifacts: 29 entries, 3 artifacts, 3835308 bytes total
+(MainProcess pid=767) INFO 11-27 23:45:31 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/2d93b267d4c6de769c1ef716a411fca606cc6bc1db72529976b3ed63c1c0f376/rank_0_0/model
+(MainProcess pid=767) INFO 11-27 23:45:31 [monitor.py:62] [backbone] torch.compile took 20.79 s in total
+(MainProcess pid=767) INFO 11-27 23:45:31 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.06 s
+(MainProcess pid=767) INFO 11-27 23:45:42 [gpu_worker.py:795] Available KV cache memory: 6.95 GiB
+(MainProcess pid=767) INFO 11-27 23:45:42 [kernel_warmup.py:294] JIT kernel warmup starting.
+(MainProcess pid=767) INFO 11-27 23:45:42 [kernel_warmup.py:304] JIT kernel warmup finished in 0.00s.
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]
+Capturing CUDA graphs (PIECEWISE):   2%|▏         | 1/51 [00:00<00:06,  7.95it/s]
+Capturing CUDA graphs (PIECEWISE):   4%|▍         | 2/51 [00:00<00:05,  8.18it/s]
+Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:05,  8.35it/s]
+Capturing CUDA graphs (PIECEWISE):   8%|▊         | 4/51 [00:00<00:05,  8.49it/s]
+Capturing CUDA graphs (PIECEWISE):  10%|▉         | 5/51 [00:00<00:05,  8.84it/s]
+Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:05,  8.91it/s]
+Capturing CUDA graphs (PIECEWISE):  14%|█▎        | 7/51 [00:00<00:04,  9.02it/s]
+Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 8/51 [00:00<00:04,  9.19it/s]
+Capturing CUDA graphs (PIECEWISE):  20%|█▉        | 10/51 [00:01<00:04,  9.70it/s]
+Capturing CUDA graphs (PIECEWISE):  24%|██▎       | 12/51 [00:01<00:03,  9.86it/s]
+Capturing CUDA graphs (PIECEWISE):  27%|██▋       | 14/51 [00:01<00:03, 10.04it/s]
+Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:01<00:03, 10.48it/s]
+Capturing CUDA graphs (PIECEWISE):  35%|███▌      | 18/51 [00:01<00:03, 10.95it/s]
+Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:01<00:02, 11.23it/s]
+Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 22/51 [00:02<00:02, 11.33it/s]
+Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:02<00:02, 11.63it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████     | 26/51 [00:02<00:02, 12.16it/s]
+Capturing CUDA graphs (PIECEWISE):  55%|█████▍    | 28/51 [00:02<00:01, 12.48it/s]
+Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:02<00:01, 12.68it/s]
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 32/51 [00:02<00:01, 12.82it/s]
+Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 34/51 [00:03<00:01, 13.07it/s]
+Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:03<00:01, 13.18it/s]
+Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:03<00:00, 13.26it/s]
+Capturing CUDA graphs (PIECEWISE):  78%|███████▊  | 40/51 [00:03<00:00, 13.37it/s]
+Capturing CUDA graphs (PIECEWISE):  82%|████████▏ | 42/51 [00:04<00:01,  4.57it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:04<00:01,  5.67it/s]
+Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:04<00:00,  6.87it/s]
+Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 48/51 [00:05<00:00,  8.03it/s]
+Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:05<00:00,  9.10it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:05<00:00,  9.59it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL):   3%|▎         | 1/35 [00:00<00:03,  9.94it/s]
+Capturing CUDA graphs (FULL):   6%|▌         | 2/35 [00:00<00:03,  9.43it/s]
+Capturing CUDA graphs (FULL):  11%|█▏        | 4/35 [00:00<00:02, 10.75it/s]
+Capturing CUDA graphs (FULL):  17%|█▋        | 6/35 [00:00<00:02, 12.20it/s]
+Capturing CUDA graphs (FULL):  23%|██▎       | 8/35 [00:00<00:02, 13.46it/s]
+Capturing CUDA graphs (FULL):  29%|██▊       | 10/35 [00:00<00:01, 14.54it/s]
+Capturing CUDA graphs (FULL):  34%|███▍      | 12/35 [00:00<00:01, 15.20it/s]
+Capturing CUDA graphs (FULL):  40%|████      | 14/35 [00:01<00:01, 15.78it/s]
+Capturing CUDA graphs (FULL):  46%|████▌     | 16/35 [00:01<00:01, 16.24it/s]
+Capturing CUDA graphs (FULL):  51%|█████▏    | 18/35 [00:01<00:01, 16.24it/s]
+Capturing CUDA graphs (FULL):  57%|█████▋    | 20/35 [00:01<00:00, 15.91it/s]
+Capturing CUDA graphs (FULL):  63%|██████▎   | 22/35 [00:01<00:00, 16.17it/s]
+Capturing CUDA graphs (FULL):  69%|██████▊   | 24/35 [00:01<00:00, 16.48it/s]
+Capturing CUDA graphs (FULL):  74%|███████▍  | 26/35 [00:01<00:00, 16.59it/s]
+Capturing CUDA graphs (FULL):  80%|████████  | 28/35 [00:01<00:00, 16.72it/s]
+Capturing CUDA graphs (FULL):  86%|████████▌ | 30/35 [00:01<00:00, 16.87it/s]
+Capturing CUDA graphs (FULL):  91%|█████████▏| 32/35 [00:02<00:00, 16.99it/s]
+Capturing CUDA graphs (FULL):  97%|█████████▋| 34/35 [00:02<00:00, 17.00it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 35/35 [00:02<00:00, 15.55it/s]
+(MainProcess pid=767) INFO 11-27 23:46:21 [model_runner.py:1216] Graph capturing finished in 9 secs, took 0.46 GiB
+(MainProcess pid=767) INFO 11-27 23:46:21 [gpu_worker.py:1175] Free memory on device (14.2/14.56 GiB) on startup. Desired GPU memory utilization is (0.6, 8.74 GiB). Actual usage is 1.33 GiB for consumed memory (weights + non-torch), 0.46 GiB for peak activation, and 0.46 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=6812416820` (6.34 GiB) to fit into requested memory, or `--kv-cache-memory=12682135552` (11.81 GiB) to fully utilize gpu memory. Current kv cache memory in use is 6.95 GiB.
+(MainProcess pid=767) INFO 11-27 23:46:22 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(MainProcess pid=767) INFO 11-27 23:46:23 [extensible_kv_cache.py:693] Memory after warmup: 12.36 GiB free, 0.05 GiB committed to the KV cache, 0.94 GiB kept for transient activations (0.48 GiB allocated at peak, 0.94 GiB of torch reservation growth); 3488 KV cache blocks (5.96 GiB) fit within the requested 8.74 GiB. Torch may reserve up to 7.56 GiB.
+(MainProcess pid=767) INFO 11-27 23:46:23 [kv_cache_utils.py:1168] GPU KV cache size: 223,232 tokens, Maximum concurrency for 8,192 tokens per request: 27.25x
+(MainProcess pid=767) INFO 11-27 23:46:23 [extensible_kv_cache.py:536] Extended KV cache to 3488 blocks (5.96 GiB).
+(MainProcess pid=767) INFO 11-27 23:46:23 [core.py:451] init engine (profile, create kv cache, warmup model) took 74.39 s (compilation: 20.79 s)
+(MainProcess pid=767) INFO 11-27 23:46:23 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[1.5B-AWQ] reader loaded in 104 s, quantization=auto_awq
+(MainProcess pid=767) WARNING 11-27 23:46:24 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+[1.5B-AWQ] idle power [33.42, 9.39] W
+[1.5B-AWQ] rep 0 squad  dense         k=10 batch   n=300 x1 acc=0.733   137.6 s   8719.9 J (29.07 J/q, other GPUs [1293] J)
+[1.5B-AWQ] rep 0 squad  dense         k=10 batch50 n= 50 x1 acc=0.720    24.3 s   1548.6 J (30.97 J/q, other GPUs [227] J)
+[1.5B-AWQ] rep 0 squad  dense         k=10 seq50   n= 50 x1 acc=0.720    26.7 s   1744.1 J (34.88 J/q, other GPUs [250] J)
+[1.5B-AWQ] rep 0 squad  dense         k=3  batch   n=300 x1 acc=0.747    30.3 s   1896.0 J (6.32 J/q, other GPUs [284] J)
+[1.5B-AWQ] rep 0 squad  dense         k=3  batch50 n= 50 x1 acc=0.740     5.3 s    332.7 J (6.65 J/q, other GPUs [50] J)
+[1.5B-AWQ] rep 0 squad  dense         k=3  seq50   n= 50 x1 acc=0.740     8.9 s    579.7 J (11.59 J/q, other GPUs [83] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=5  batch   n=200 x1 acc=0.390    43.0 s   2692.6 J (13.46 J/q, other GPUs [408] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=5  batch50 n= 50 x1 acc=0.360    10.6 s    663.1 J (13.26 J/q, other GPUs [101] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=5  seq50   n= 50 x1 acc=0.360    12.9 s    836.8 J (16.74 J/q, other GPUs [123] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=3  batch   n=200 x1 acc=0.365    21.8 s   1364.9 J (6.82 J/q, other GPUs [209] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=3  batch50 n= 50 x1 acc=0.280     5.4 s    343.4 J (6.87 J/q, other GPUs [53] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=3  seq50   n= 50 x1 acc=0.280     7.9 s    513.0 J (10.26 J/q, other GPUs [75] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=10 batch   n=200 x1 acc=0.395   124.1 s   7909.6 J (39.55 J/q, other GPUs [1168] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=10 batch50 n= 50 x1 acc=0.420    30.2 s   1918.5 J (38.37 J/q, other GPUs [282] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=10 seq50   n= 50 x1 acc=0.420    31.5 s   2052.4 J (41.05 J/q, other GPUs [295] J)
+[1.5B-AWQ] rep 0 squad  dense         k=5  batch   n=300 x1 acc=0.753    54.5 s   3406.3 J (11.35 J/q, other GPUs [511] J)
+[1.5B-AWQ] rep 0 squad  dense         k=5  batch50 n= 50 x1 acc=0.780     9.6 s    597.2 J (11.94 J/q, other GPUs [89] J)
+[1.5B-AWQ] rep 0 squad  dense         k=5  seq50   n= 50 x1 acc=0.780    12.8 s    824.1 J (16.48 J/q, other GPUs [119] J)
+[1.5B-AWQ] rep 0 squad  closed_book   k=0  batch   n=300 x2 acc=0.100     3.7 s    231.3 J (0.77 J/q, other GPUs [35] J)
+[1.5B-AWQ] rep 0 squad  closed_book   k=0  batch50 n= 50 x8 acc=0.100     0.7 s     42.4 J (0.85 J/q, other GPUs [6] J)
+[1.5B-AWQ] rep 0 squad  closed_book   k=0  seq50   n= 50 x2 acc=0.100     2.8 s    181.1 J (3.62 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 0 hotpot closed_book   k=0  batch   n=200 x2 acc=0.120     2.8 s    177.3 J (0.89 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 0 hotpot closed_book   k=0  batch50 n= 50 x7 acc=0.180     0.8 s     52.3 J (1.05 J/q, other GPUs [8] J)
+[1.5B-AWQ] rep 0 hotpot closed_book   k=0  seq50   n= 50 x2 acc=0.180     3.0 s    194.7 J (3.89 J/q, other GPUs [28] J)
+[1.5B-AWQ] rep 0 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.405   163.5 s  10398.1 J (51.99 J/q, other GPUs [1528] J)
+[1.5B-AWQ] rep 0 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.300    43.6 s   2788.3 J (55.77 J/q, other GPUs [408] J)
+[1.5B-AWQ] rep 0 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.340   172.5 s  11264.1 J (225.28 J/q, other GPUs [1630] J)
+[1.5B-AWQ] rep 0 squad  dense         k=1  batch   n=300 x1 acc=0.683    12.1 s    768.2 J (2.56 J/q, other GPUs [115] J)
+[1.5B-AWQ] rep 0 squad  dense         k=1  batch50 n= 50 x3 acc=0.660     2.1 s    135.6 J (2.71 J/q, other GPUs [20] J)
+[1.5B-AWQ] rep 0 squad  dense         k=1  seq50   n= 50 x1 acc=0.660     5.1 s    333.4 J (6.67 J/q, other GPUs [49] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=1  batch   n=200 x1 acc=0.245     8.6 s    541.0 J (2.70 J/q, other GPUs [80] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=1  batch50 n= 50 x3 acc=0.240     2.2 s    137.6 J (2.75 J/q, other GPUs [20] J)
+[1.5B-AWQ] rep 0 hotpot dense         k=1  seq50   n= 50 x2 acc=0.240     4.8 s    307.3 J (6.15 J/q, other GPUs [45] J)
+[1.5B-AWQ] rep 1 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.405   163.6 s  10394.1 J (51.97 J/q, other GPUs [1533] J)
+[1.5B-AWQ] rep 1 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.300    43.7 s   2789.8 J (55.80 J/q, other GPUs [410] J)
+[1.5B-AWQ] rep 1 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.340   172.4 s  11257.2 J (225.14 J/q, other GPUs [1609] J)
+[1.5B-AWQ] rep 1 hotpot closed_book   k=0  batch   n=200 x2 acc=0.120     2.8 s    177.2 J (0.89 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 1 hotpot closed_book   k=0  batch50 n= 50 x7 acc=0.180     0.8 s     52.4 J (1.05 J/q, other GPUs [8] J)
+[1.5B-AWQ] rep 1 hotpot closed_book   k=0  seq50   n= 50 x2 acc=0.180     3.0 s    194.4 J (3.89 J/q, other GPUs [28] J)
+[1.5B-AWQ] rep 1 squad  dense         k=10 batch   n=300 x1 acc=0.733   136.8 s   8712.0 J (29.04 J/q, other GPUs [1281] J)
+[1.5B-AWQ] rep 1 squad  dense         k=10 batch50 n= 50 x1 acc=0.720    24.3 s   1546.2 J (30.92 J/q, other GPUs [230] J)
+[1.5B-AWQ] rep 1 squad  dense         k=10 seq50   n= 50 x1 acc=0.720    26.8 s   1745.4 J (34.91 J/q, other GPUs [256] J)
+[1.5B-AWQ] rep 1 squad  dense         k=3  batch   n=300 x1 acc=0.747    30.4 s   1900.4 J (6.33 J/q, other GPUs [289] J)
+[1.5B-AWQ] rep 1 squad  dense         k=3  batch50 n= 50 x1 acc=0.740     5.3 s    337.6 J (6.75 J/q, other GPUs [51] J)
+[1.5B-AWQ] rep 1 squad  dense         k=3  seq50   n= 50 x1 acc=0.740     8.9 s    579.4 J (11.59 J/q, other GPUs [85] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=10 batch   n=200 x1 acc=0.395   124.1 s   7918.6 J (39.59 J/q, other GPUs [1166] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=10 batch50 n= 50 x1 acc=0.420    30.2 s   1912.9 J (38.26 J/q, other GPUs [283] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=10 seq50   n= 50 x1 acc=0.420    31.5 s   2046.9 J (40.94 J/q, other GPUs [295] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=5  batch   n=200 x1 acc=0.390    42.8 s   2685.6 J (13.43 J/q, other GPUs [401] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=5  batch50 n= 50 x1 acc=0.360    10.6 s    664.6 J (13.29 J/q, other GPUs [99] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=5  seq50   n= 50 x1 acc=0.360    12.9 s    844.0 J (16.88 J/q, other GPUs [120] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=3  batch   n=200 x1 acc=0.365    21.9 s   1368.2 J (6.84 J/q, other GPUs [204] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=3  batch50 n= 50 x1 acc=0.280     5.5 s    344.3 J (6.89 J/q, other GPUs [51] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=3  seq50   n= 50 x1 acc=0.280     8.0 s    519.4 J (10.39 J/q, other GPUs [74] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=1  batch   n=200 x1 acc=0.245     8.5 s    535.1 J (2.68 J/q, other GPUs [79] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=1  batch50 n= 50 x3 acc=0.240     2.2 s    137.6 J (2.75 J/q, other GPUs [20] J)
+[1.5B-AWQ] rep 1 hotpot dense         k=1  seq50   n= 50 x2 acc=0.240     4.8 s    310.2 J (6.20 J/q, other GPUs [45] J)
+[1.5B-AWQ] rep 1 squad  dense         k=1  batch   n=300 x1 acc=0.683    12.1 s    760.6 J (2.54 J/q, other GPUs [113] J)
+[1.5B-AWQ] rep 1 squad  dense         k=1  batch50 n= 50 x3 acc=0.660     2.1 s    136.7 J (2.73 J/q, other GPUs [20] J)
+[1.5B-AWQ] rep 1 squad  dense         k=1  seq50   n= 50 x1 acc=0.660     5.2 s    333.5 J (6.67 J/q, other GPUs [48] J)
+[1.5B-AWQ] rep 1 squad  dense         k=5  batch   n=300 x1 acc=0.753    54.6 s   3409.2 J (11.36 J/q, other GPUs [508] J)
+[1.5B-AWQ] rep 1 squad  dense         k=5  batch50 n= 50 x1 acc=0.780     9.6 s    596.0 J (11.92 J/q, other GPUs [89] J)
+[1.5B-AWQ] rep 1 squad  dense         k=5  seq50   n= 50 x1 acc=0.780    12.8 s    829.2 J (16.58 J/q, other GPUs [120] J)
+[1.5B-AWQ] rep 1 squad  closed_book   k=0  batch   n=300 x2 acc=0.100     3.7 s    231.5 J (0.77 J/q, other GPUs [34] J)
+[1.5B-AWQ] rep 1 squad  closed_book   k=0  batch50 n= 50 x8 acc=0.100     0.7 s     42.3 J (0.85 J/q, other GPUs [6] J)
+[1.5B-AWQ] rep 1 squad  closed_book   k=0  seq50   n= 50 x2 acc=0.100     2.8 s    181.1 J (3.62 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 2 hotpot closed_book   k=0  batch   n=200 x2 acc=0.120     2.8 s    176.4 J (0.88 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 2 hotpot closed_book   k=0  batch50 n= 50 x7 acc=0.180     0.8 s     52.7 J (1.05 J/q, other GPUs [8] J)
+[1.5B-AWQ] rep 2 hotpot closed_book   k=0  seq50   n= 50 x2 acc=0.180     3.0 s    197.7 J (3.95 J/q, other GPUs [28] J)
+[1.5B-AWQ] rep 2 squad  dense         k=10 batch   n=300 x1 acc=0.733   136.9 s   8719.4 J (29.06 J/q, other GPUs [1279] J)
+[1.5B-AWQ] rep 2 squad  dense         k=10 batch50 n= 50 x1 acc=0.720    24.3 s   1544.0 J (30.88 J/q, other GPUs [231] J)
+[1.5B-AWQ] rep 2 squad  dense         k=10 seq50   n= 50 x1 acc=0.720    26.8 s   1740.3 J (34.81 J/q, other GPUs [257] J)
+[1.5B-AWQ] rep 2 squad  closed_book   k=0  batch   n=300 x2 acc=0.100     3.7 s    234.4 J (0.78 J/q, other GPUs [35] J)
+[1.5B-AWQ] rep 2 squad  closed_book   k=0  batch50 n= 50 x8 acc=0.100     0.7 s     41.9 J (0.84 J/q, other GPUs [6] J)
+[1.5B-AWQ] rep 2 squad  closed_book   k=0  seq50   n= 50 x2 acc=0.100     2.7 s    178.5 J (3.57 J/q, other GPUs [26] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=3  batch   n=200 x1 acc=0.365    21.8 s   1366.6 J (6.83 J/q, other GPUs [208] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=3  batch50 n= 50 x1 acc=0.280     5.5 s    343.1 J (6.86 J/q, other GPUs [52] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=3  seq50   n= 50 x1 acc=0.280     8.0 s    518.8 J (10.38 J/q, other GPUs [76] J)
+[1.5B-AWQ] rep 2 squad  dense         k=3  batch   n=300 x1 acc=0.747    30.6 s   1912.3 J (6.37 J/q, other GPUs [288] J)
+[1.5B-AWQ] rep 2 squad  dense         k=3  batch50 n= 50 x1 acc=0.740     5.4 s    337.4 J (6.75 J/q, other GPUs [51] J)
+[1.5B-AWQ] rep 2 squad  dense         k=3  seq50   n= 50 x1 acc=0.740     8.9 s    585.1 J (11.70 J/q, other GPUs [85] J)
+[1.5B-AWQ] rep 2 hotpot iterative_r3  k=3  batch   n=200 x1 acc=0.405   163.7 s  10390.7 J (51.95 J/q, other GPUs [1530] J)
+[1.5B-AWQ] rep 2 hotpot iterative_r3  k=3  batch50 n= 50 x1 acc=0.300    43.5 s   2777.9 J (55.56 J/q, other GPUs [406] J)
+[1.5B-AWQ] rep 2 hotpot iterative_r3  k=3  seq50   n= 50 x1 acc=0.340   172.5 s  11260.2 J (225.20 J/q, other GPUs [1610] J)
+[1.5B-AWQ] rep 2 squad  dense         k=1  batch   n=300 x1 acc=0.683    12.3 s    773.2 J (2.58 J/q, other GPUs [114] J)
+[1.5B-AWQ] rep 2 squad  dense         k=1  batch50 n= 50 x3 acc=0.660     2.1 s    135.8 J (2.72 J/q, other GPUs [20] J)
+[1.5B-AWQ] rep 2 squad  dense         k=1  seq50   n= 50 x1 acc=0.660     5.2 s    333.8 J (6.68 J/q, other GPUs [48] J)
+[1.5B-AWQ] rep 2 squad  dense         k=5  batch   n=300 x1 acc=0.753    54.5 s   3409.0 J (11.36 J/q, other GPUs [510] J)
+[1.5B-AWQ] rep 2 squad  dense         k=5  batch50 n= 50 x1 acc=0.780     9.6 s    597.4 J (11.95 J/q, other GPUs [91] J)
+[1.5B-AWQ] rep 2 squad  dense         k=5  seq50   n= 50 x1 acc=0.780    12.8 s    828.4 J (16.57 J/q, other GPUs [122] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=1  batch   n=200 x1 acc=0.245     8.6 s    542.7 J (2.71 J/q, other GPUs [82] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=1  batch50 n= 50 x3 acc=0.240     2.2 s    137.4 J (2.75 J/q, other GPUs [21] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=1  seq50   n= 50 x2 acc=0.240     4.8 s    307.3 J (6.15 J/q, other GPUs [46] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=10 batch   n=200 x1 acc=0.395   124.1 s   7911.4 J (39.56 J/q, other GPUs [1179] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=10 batch50 n= 50 x1 acc=0.420    30.2 s   1923.8 J (38.48 J/q, other GPUs [283] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=10 seq50   n= 50 x1 acc=0.420    31.4 s   2052.8 J (41.06 J/q, other GPUs [294] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=5  batch   n=200 x1 acc=0.390    42.8 s   2692.2 J (13.46 J/q, other GPUs [400] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=5  batch50 n= 50 x1 acc=0.360    10.6 s    663.1 J (13.26 J/q, other GPUs [99] J)
+[1.5B-AWQ] rep 2 hotpot dense         k=5  seq50   n= 50 x1 acc=0.360    13.0 s    841.5 J (16.83 J/q, other GPUs [122] J)
+[1.5B-AWQ] done in 57.1 min -> results/1.5B-AWQ.json
